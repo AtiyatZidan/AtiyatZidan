@@ -23,7 +23,7 @@ Statistical Inference, Linear Algebra, and Data Structures in C++.
 
 ### 📫 Let's Connect!
 - **linkedin**
-
+https://www.linkedin.com/in/atiyat-zidan-62914a17a
 - **Email:** atiyat.moradzidan@gmail.com
   
 - **Fun fact:** 
