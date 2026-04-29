@@ -2,24 +2,25 @@
 
 ### 🎓 Academic Excellence
 
-- **B.Sc. (Honors) in Mathematical Sciences & Informatics**
+- **B.Sc. (Honors) in Computer Science and Statistics**
 
 - **Major:**
  Statistics & Computer Science.
 
 - **Institution:**
-   University of Khartoum
+   University of Khartoum |Faculty Of Mathmatical Science and Informatics
 
-- **I’m currently working on:** 
-Building a strong foundation in Mathematical Modeling and using Python to solve statistical problems.
+- **I’m currently working as:**
+   A Teaching Assistant at the University of Khartoum, focusing on Statistical Inference and Sampling.
+  
+- **I’m currently refining:**
+  Advanced Machine Learning models and Deep Learning (CNN) frameworks.
 
-- **I’m currently learning:** 
-The mathematical principles behind Neural Networks and Reinforcement Learning.
-
-- **I’m looking to collaborate on:** Research projects that use Mathematics to solve African-centric challenges through AI.
+ - **I’m looking to collaborate on:**
+  Data-driven projects that solve humanitarian and social challenges through AI.  
 
 - **Ask me about:** 
-Statistical Inference, Linear Algebra, and Data Structures in C++.
+Statistical Inference, Probability ,Linear Algebra, and Data Structures in C++.
 
 ### 📫 Let's Connect!
 - **linkedin**
